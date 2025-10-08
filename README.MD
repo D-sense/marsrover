@@ -35,3 +35,9 @@ Output:
 ```bash
 go test -v ./...
 ```
+
+## Future Improvements
+- I would definitely consider adding fuzz testing to discover edge cases and improve robustness. Alsdo, benchmarking the tests.
+- Code Quality  & architecture: such as error handling, Inout validation.
+- Support configuration and Logging.
+- Support multiple rovers running concurrently and ability to detect possible colission.
